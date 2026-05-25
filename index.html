@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Rural El Progreso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Portal Rural El Progreso</h1>
+        <p>Información agrícola, ganadera y talleres rurales</p>
+    </header>
+
+    <nav>
+        <a href="#agricultura">Agricultura</a>
+        <a href="#ganaderia">Ganadería</a>
+        <a href="#inscripcion">Inscripción</a>
+    </nav>
+
+    <main>
+
+        <section id="agricultura">
+            <h2>Agricultura</h2>
+
+            <article>
+                <h3>Producción de Maíz</h3>
+                <p>Se producen aproximadamente 300 kg semanales de maíz.</p>
+            </article>
+
+            <article>
+                <h3>Cultivo de Café</h3>
+                <p>La comunidad fortalece la producción de café sostenible.</p>
+            </article>
+        </section>
+
+        <section id="ganaderia">
+            <h2>Ganadería</h2>
+
+            <article>
+                <h3>Producción Lechera</h3>
+                <p>Se recolectan aproximadamente 120 litros semanales de leche.</p>
+            </article>
+
+            <article>
+                <h3>Cuidado Bovino</h3>
+                <p>Se realizan controles veterinarios para mejorar la salud animal.</p>
+            </article>
+        </section>
+
+        <section id="inscripcion">
+            <h2>Inscripción a Talleres Rurales</h2>
+
+            <form id="formulario">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" required autocomplete="name">
+
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" required step="1">
+
+                <label for="contacto">Número de contacto:</label>
+                <input type="tel" id="contacto" required inputmode="numeric" maxlength="10" pattern="[0-9]{10}"
+                    autocomplete="tel">
+                <small>Debe contener exactamente 10 dígitos.</small>
+
+                <button type="submit">Inscribirse</button>
+            </form>
+
+            <p id="mensaje"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Comunidad Rural El Progreso - 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

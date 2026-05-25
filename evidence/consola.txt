@@ -1,0 +1,8 @@
+Verificación de consola
+----------------------
+- Errores de consola detectados: ninguno
+- Pruebas realizadas:
+  - Carga de la página
+  - Envío con edad inválida
+  - Envío con contacto inválido
+  - Envío con datos válidos

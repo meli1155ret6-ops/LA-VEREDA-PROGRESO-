@@ -1,0 +1,10 @@
+Resumen del DOM y estructura semántica
+--------------------------------------
+- h1: 1
+- nav: 1 con 3 enlaces internos
+- main: 1
+- section: 3
+- article: 4
+- h2: 3
+- h3: 4
+- formulario dentro de sección de inscripción
